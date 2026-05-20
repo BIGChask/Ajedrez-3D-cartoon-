@@ -1,0 +1,6 @@
+{
+  "name": "Ajedrez 3D Cartoon",
+  "description": "Un divertido juego de ajedrez en 3D donde adorables minimuñecos de dibujos animados mueven las piezas por ti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
